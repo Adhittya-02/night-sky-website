@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Night Sky - A Cosmic Journey</title>
+    <meta name="description" content="Informational journey through the cosmos covering stars, nebulas, galaxies, and exploration.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Fullscreen canvas for stars, nebulas, and shooting stars -->
+    <canvas id="cosmic-canvas"></canvas>
+
+    <!-- Overlay content -->
+    <div id="app">
+        <!-- NAVIGATION -->
+        <nav class="top-nav">
+            <div class="nav-container">
+                <div class="nav-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#stars">Stars</a>
+                    <a href="#galaxies">Galaxies</a>
+                    <a href="#nebulas">Nebulae</a>
+                    <a href="#comets">Comets</a>
+                </div>
+                <a href="#contact" class="btn-nav">Contact Me</a>
+            </div>
+        </nav>
+
+        <!-- 1. HOME -->
+        <header id="home" class="section">
+            <div class="hero-content fade-in">
+                <h1 class="glow-text">The Cosmos</h1>
+                <p class="subtitle">Exploring the Infinite Beauty of the Night Sky</p>
+                <a href="#about" class="btn-explore">
+                    <span class="btn-text">Begin Journey</span>
+                </a>
+            </div>
+        </header>
+
+        <!-- 2. ABOUT THE NIGHT SKY -->
+        <section id="about" class="section">
+            <div class="container layout-split fade-in-up">
+                <div class="text-content glass-panel">
+                    <h2>About the Night Sky</h2>
+                    <p>Since the dawn of humanity, the night sky has been a canvas of infinite wonder. Across civilizations, looking up at the stars has inspired mythology, science, navigation, and philosophy.</p>
+                    <p>Cosmic exploration is our attempt to understand what lies beyond our terrestrial home. The universe is a vast, ever-expanding tapestry of energy and matter, holding the secrets to our origin and future.</p>
+                </div>
+                <div class="visual-panel">
+                    <img data-src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=800&q=80" class="lazy cosmic-img" alt="Milky Way over mountains">
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. STARS & CONSTELLATIONS -->
+        <section id="stars" class="section">
+            <div class="container layout-split reverse fade-in-up">
+                <div class="text-content glass-panel">
+                    <h2>Stars & Constellations</h2>
+                    <p>Stars are massive, luminous spheres of glowing plasma held together by their own gravity. They are the fundamental building blocks of the universe, fusing elements in their cores to emit brilliant light.</p>
+                    <p>For millennia, humans have connected these celestial dots to form <strong>Constellations</strong>—patterns that represent legendary figures, animals, and mythological artifacts, serving as ancient maps of the sky.</p>
+                </div>
+                <div class="visual-panel">
+                    <img data-src="https://images.unsplash.com/photo-1543722530-d2c3201371e7?auto=format&fit=crop&w=800&q=80" class="lazy cosmic-img" alt="Clear night starfield">
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. GALAXIES -->
+        <section id="galaxies" class="section">
+            <div class="container layout-split fade-in-up">
+                <div class="text-content glass-panel">
+                    <h2>Galaxies</h2>
+                    <p>A galaxy is a massive gravitationally bound system consisting of stars, stellar remnants, interstellar gas, dust, and dark matter.</p>
+                    <p>There are over 100 billion galaxies in the observable universe. They come in various magnificent shapes: beautiful swirling <strong>Spiral Galaxies</strong> like our own Milky Way, giant <strong>Elliptical Galaxies</strong>, and chaotically structured <strong>Irregular Galaxies</strong>.</p>
+                </div>
+                <div class="visual-panel">
+                    <img data-src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=80" class="lazy cosmic-img" alt="Spiral Galaxy">
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. NEBULA & COSMIC CLOUDS -->
+        <section id="nebulas" class="section">
+            <div class="container layout-split reverse fade-in-up">
+                <div class="text-content glass-panel">
+                    <h2>Nebulae & Cosmic Clouds</h2>
+                    <p>A nebula is a distinct luminescent part of the interstellar medium, consisting of ionized, neutral, or molecular hydrogen as well as cosmic dust.</p>
+                    <p>These breathtaking, colorful clouds serve as <strong>stellar nurseries</strong>, places where dense regions of gas collapse under gravity to form new, blazing stars, painting the cosmos in vibrant purples, pinks, and blues.</p>
+                </div>
+                <div class="visual-panel">
+                    <img data-src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=800&q=80" class="lazy cosmic-img" alt="Colorful Nebula">
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. COMETS & SHOOTING STARS -->
+        <section id="comets" class="section">
+            <div class="container layout-split fade-in-up">
+                <div class="text-content glass-panel">
+                    <h2>Comets & Shooting Stars</h2>
+                    <p>Comets are cosmic snowballs of frozen gases, rock, and dust that orbit the Sun. When they approach the inner solar system, they heat up and spew out glowing gas and dust, forming a spectacular tail.</p>
+                    <p><strong>Shooting stars</strong> (meteors) occur when space debris enters Earth's atmosphere at high speed and burns up, creating a brilliant, fleeting streak of light across the night sky.</p>
+                </div>
+                <div class="visual-panel">
+                    <img data-src="https://images.unsplash.com/photo-1464802686167-b939a6910659?auto=format&fit=crop&w=800&q=80" class="lazy cosmic-img" alt="Meteor Shower">
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. ASTRONOMY & SPACE EXPLORATION -->
+        <section id="exploration" class="section">
+            <div class="container layout-split reverse fade-in-up">
+                <div class="text-content glass-panel">
+                    <h2>Astronomy & Space Exploration</h2>
+                    <p>Through powerful telescopes, satellites, and interplanetary probes, humanity has pushed the boundaries of our cosmic understanding.</p>
+                    <p>From the Hubble and James Webb Space Telescopes to rovers on Mars, we continue to gaze deeper into the fabric of space-time, seeking answers to monumental questions about life, gravity, and the nature of reality itself.</p>
+                </div>
+                <div class="visual-panel">
+                    <img data-src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?auto=format&fit=crop&w=800&q=80" class="lazy cosmic-img" alt="Space Observatory Telescope">
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. CONTACT / EXPLORE MORE -->
+        <footer id="contact" class="section footer-section">
+            <div class="container">
+                <div class="text-center">
+                    <h2 style="font-size: 2.5rem; margin-bottom: 0.5rem; text-align: center;">Need a Custom Design?</h2>
+                    <p style="font-size: 1.2rem; margin-bottom: 2rem;">If you want a portfolio or a specific web design for your brand, let's connect.</p>
+                    
+                    <div class="social-links" style="display: flex; justify-content: center; gap: 2rem; margin-bottom: 4rem;">
+                        <a href="https://www.instagram.com/adhittyasurya" target="_blank" class="glow-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                            Instagram (@adhittyasurya)
+                        </a>
+                        <a href="https://www.linkedin.com/in/adhittya-surya-40204b211" target="_blank" class="glow-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            LinkedIn
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Designed and Developed by Adhittya Surya.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
